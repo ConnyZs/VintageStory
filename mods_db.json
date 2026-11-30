@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T14:09:51Z",
+  "updated": "2026-11-30T15:15:36Z",
   "mods": [
     {
       "name": "Adventurer's Walking Stick",
@@ -1225,15 +1225,6 @@
       "category": "Other",
       "section": "1.22",
       "server_state": "yes",
-      "proposed": false,
-      "note": ""
-    },
-    {
-      "name": "",
-      "link": "https://mods.vintagestory.at/chiseledgroundplacement",
-      "category": "Other",
-      "section": "1.22",
-      "server_state": "remove",
       "proposed": false,
       "note": ""
     },
