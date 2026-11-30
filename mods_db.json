@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-30T17:23:50Z",
+  "updated": "2026-11-30T14:09:47Z",
   "mods": [
     {
       "name": "Adventurer's Walking Stick",
@@ -1413,7 +1413,7 @@
       "link": "https://mods.vintagestory.at/show/mod/50376",
       "category": "Other",
       "section": "1.22",
-      "server_state": "yes",
+      "server_state": "remove",
       "proposed": false,
       "note": ""
     },
