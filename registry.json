@@ -1,5 +1,5 @@
 {
-  "generated": "20261129-200119",
+  "generated": "20261130-161823",
   "game_version": "1.22.7",
   "check_ts": "20261129-200119",
   "latest_engine": "1.22.7",
@@ -8,17 +8,17 @@
   "modset": {
     "server_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset.zip",
     "full_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset-full.zip",
-    "server_count": 162,
-    "full_count": 166,
-    "server_size": 277380947,
-    "full_size": 278302569,
+    "server_count": 160,
+    "full_count": 164,
+    "server_size": 251327793,
+    "full_size": 252249415,
     "client_only": [
       "Natural Foliage",
       "OptiTime",
       "Status HUD",
       "StepUp Advanced"
     ],
-    "generated": "20261030-182628"
+    "generated": "20261130-161743"
   },
   "admin_url": "http://127.0.0.1:3042",
   "categories": [
@@ -53,7 +53,7 @@
     "Weapons",
     "Worldgen"
   ],
-  "count": 175,
+  "count": 174,
   "mods": [
     {
       "name": "Adventurer's Walking Stick",
@@ -66,10 +66,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "3.0.10",
+      "version": "3.0.12",
       "build_version": "3.0.12",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -185,10 +185,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "build_version": "2.3.3",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -372,10 +372,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "0.6.4",
+      "version": "0.6.5",
       "build_version": "0.6.5",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -389,10 +389,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.12",
-      "build_version": "1.2.13",
+      "version": "1.2.14",
+      "build_version": "1.2.14",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -406,10 +406,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "build_version": "2.1.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -474,10 +474,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "0.7.13",
-      "build_version": "0.8.3",
+      "version": "0.8.4",
+      "build_version": "0.8.4",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -576,10 +576,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "3.3.1",
+      "version": "3.4.0",
       "build_version": "3.4.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -610,8 +610,8 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.18",
-      "build_version": "1.2.18",
+      "version": "1.2.19",
+      "build_version": "1.2.19",
       "build_branch": "1.22",
       "update_pending": false,
       "proposed": false
@@ -644,10 +644,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.14",
-      "build_version": "1.2.16",
+      "version": "1.2.17",
+      "build_version": "1.2.17",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -661,10 +661,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "build_version": "2.3.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -678,10 +678,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.5",
+      "version": "2.0.0",
       "build_version": "2.0.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -695,10 +695,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.4.6",
+      "version": "2.0.1",
       "build_version": "2.0.1",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -712,10 +712,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.9.5",
+      "version": "1.9.7",
       "build_version": "1.9.7",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -780,10 +780,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "3.0.4",
+      "version": "3.0.5",
       "build_version": "3.0.5",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -848,10 +848,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.3.1",
+      "version": "2.0.0",
       "build_version": "2.0.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -865,10 +865,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.8.2",
+      "version": "1.9.4",
       "build_version": "1.9.4",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -882,10 +882,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "build_version": "2.2.2",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -950,10 +950,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "build_version": "4.0.1",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -1001,8 +1001,8 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.1.1",
-      "build_version": "2.1.1",
+      "version": "2.1.2",
+      "build_version": "2.1.2",
       "build_branch": "1.22",
       "update_pending": false,
       "proposed": false
@@ -1086,10 +1086,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.0.0-dev.17",
+      "version": "2.0.0-dev.18",
       "build_version": "2.0.0-dev.18",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -1103,10 +1103,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.0.0-dev.28",
+      "version": "2.0.0-dev.32",
       "build_version": "2.0.0-dev.32",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -1331,23 +1331,6 @@
       "proposed": false
     },
     {
-      "name": "Improved Handbook Recipe Helper",
-      "modid": "improvedhandbookrecipesfork",
-      "section": "1.22",
-      "category": "Utility",
-      "on_server": false,
-      "link": "https://mods.vintagestory.at/improvedhandbookrecipesfork",
-      "server_only": false,
-      "server_state": "no",
-      "avail": "available",
-      "note": "available for 1.22 (installs on update)",
-      "version": "1227.0.5",
-      "build_version": "1227.0.7",
-      "build_branch": "1.22",
-      "update_pending": false,
-      "proposed": false
-    },
-    {
       "name": "Stone Quarry Standalone Repack",
       "modid": "stonequarryrepckfipil",
       "section": "1.22",
@@ -1562,10 +1545,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "build_version": "3.4.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -1579,10 +1562,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "3.8.2",
+      "version": "3.8.3",
       "build_version": "3.8.3",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -1970,10 +1953,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.15",
+      "version": "1.2.17",
       "build_version": "1.2.17",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2089,10 +2072,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "build_version": "2.1.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2106,10 +2089,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.1.0",
+      "version": "2.2.1",
       "build_version": "2.2.1",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2123,10 +2106,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "build_version": "2.3.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2225,10 +2208,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.0.8",
+      "version": "1.2.0",
       "build_version": "1.2.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2327,10 +2310,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "build_version": "1.8.3",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2344,10 +2327,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1227.0.5",
+      "version": "1227.0.7",
       "build_version": "1227.0.7",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2380,23 +2363,6 @@
       "note": "available for 1.22 (installs on update)",
       "version": "0.3.2",
       "build_version": "0.3.2",
-      "build_branch": "1.22",
-      "update_pending": false,
-      "proposed": false
-    },
-    {
-      "name": "Chiseled Ground Placement",
-      "modid": "chiseledgroundplacement",
-      "section": "1.22",
-      "category": "Chisel",
-      "on_server": true,
-      "link": "https://mods.vintagestory.at/chiseledgroundplacement",
-      "server_only": false,
-      "server_state": "yes",
-      "avail": "available",
-      "note": "available for 1.22 (installs on update)",
-      "version": "0.2.2",
-      "build_version": "0.2.2",
       "build_branch": "1.22",
       "update_pending": false,
       "proposed": false
@@ -2447,7 +2413,7 @@
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
       "version": "1.5.17",
-      "build_version": "1.5.19",
+      "build_version": "1.5.20",
       "build_branch": "1.22",
       "update_pending": false,
       "proposed": false
@@ -2548,10 +2514,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "build_version": "1.0.5",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2582,10 +2548,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "build_version": "1.1.4",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2708,23 +2674,6 @@
       "proposed": false
     },
     {
-      "name": "AstraTerra",
-      "modid": "astraterra",
-      "section": "1.22",
-      "category": "Other",
-      "on_server": true,
-      "link": "https://mods.vintagestory.at/show/mod/50376",
-      "server_only": false,
-      "server_state": "yes",
-      "avail": "available",
-      "note": "available for 1.22 (installs on update)",
-      "version": "0.15.0",
-      "build_version": "0.15.0",
-      "build_branch": "1.22",
-      "update_pending": false,
-      "proposed": false
-    },
-    {
       "name": "Place it Anywhere",
       "modid": "placeitanywhere",
       "section": "1.22",
@@ -2735,10 +2684,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "0.7.9",
+      "version": "0.7.10",
       "build_version": "0.7.10",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2752,10 +2701,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "build_version": "1.2.7",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2786,10 +2735,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "build_version": "1.1.1",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2820,10 +2769,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.4.2",
+      "version": "1.6.0",
       "build_version": "1.6.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2888,10 +2837,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "2.1.0",
+      "version": "2.1.4",
       "build_version": "2.1.4",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -2905,10 +2854,10 @@
       "server_state": "yes",
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
-      "version": "1.4.1",
+      "version": "2.0.0",
       "build_version": "2.0.0",
       "build_branch": "1.22",
-      "update_pending": true,
+      "update_pending": false,
       "proposed": false
     },
     {
@@ -3043,6 +2992,40 @@
       "proposed": false,
       "custom": true,
       "client_only": false
+    },
+    {
+      "name": "astraterra",
+      "modid": "astraterra",
+      "section": "1.22",
+      "category": "Other",
+      "on_server": true,
+      "link": null,
+      "server_state": "yes",
+      "avail": "available",
+      "note": "",
+      "version": "0.15.0",
+      "build_version": "0.15.0",
+      "build_branch": "1.22",
+      "update_pending": false,
+      "proposed": false,
+      "untracked": true
+    },
+    {
+      "name": "chiseledgroundplacement",
+      "modid": "chiseledgroundplacement",
+      "section": "1.22",
+      "category": "Other",
+      "on_server": true,
+      "link": null,
+      "server_state": "yes",
+      "avail": "available",
+      "note": "",
+      "version": "0.2.2",
+      "build_version": "0.2.2",
+      "build_branch": "1.22",
+      "update_pending": false,
+      "proposed": false,
+      "untracked": true
     }
   ]
 }

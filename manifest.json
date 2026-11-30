@@ -1,7 +1,7 @@
 {
   "game_version": "1.22.7",
-  "generated": "20261030-182447",
-  "count": 162,
+  "generated": "20261130-161616",
+  "count": 160,
   "mods": [
     {
       "filename": "ExtraInfo-v2.2.1.zip",
@@ -22,22 +22,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/windmillsailfix.zip"
     },
     {
-      "filename": "ACulinaryArtillery_2.0.0-dev.28.zip",
-      "sha256": "95ee7899231531f939eda6df3b76a02b80b68ea4317797fbaba85107cc6133dc",
-      "size": 1145181,
+      "filename": "ACulinaryArtillery_2.0.0-dev.32.zip",
+      "sha256": "4b5ce8c5c63f926ad444b50a890145fc5f1d8185a4eade685ee355b34139adb4",
+      "size": 1675116,
       "modid": "aculinaryartillery",
-      "version": "2.0.0-dev.28",
+      "version": "2.0.0-dev.32",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ACulinaryArtillery_2.0.0-dev.28.zip"
-    },
-    {
-      "filename": "AstraTerra-0.15.0.zip",
-      "sha256": "2757eb941f602f69fa192c6dcbfe4ac3a6e978c31a227237bffa66e1ebcc03ec",
-      "size": 28957608,
-      "modid": "astraterra",
-      "version": "0.15.0",
-      "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/AstraTerra-0.15.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ACulinaryArtillery_2.0.0-dev.32.zip"
     },
     {
       "filename": "AttributeRenderingLibrary-v3.2.0.zip",
@@ -67,13 +58,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BetterCrates_v1.10.0.zip"
     },
     {
-      "filename": "BetterRuinsv0.6.4.zip",
-      "sha256": "c71a4c7d0082d198ce673a0587bdd9722a4ad2911871cad9f069cbca35e28b18",
-      "size": 39764234,
+      "filename": "BetterRuinsv0.6.5.zip",
+      "sha256": "89e80b5f2f6a2bba416911cf0c0b44d85b34cf6c2d717f9a14e445b9b26e2759",
+      "size": 40521772,
       "modid": "betterruins",
-      "version": "0.6.4",
+      "version": "0.6.5",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BetterRuinsv0.6.4.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BetterRuinsv0.6.5.zip"
     },
     {
       "filename": "BetterSticks_v1.2.1.zip",
@@ -94,13 +85,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BirdsEye_0.1.4.zip"
     },
     {
-      "filename": "BloodTrail-v1.2.12.zip",
-      "sha256": "26cf951279b024f769ec6c5d4768f59877e104bd386fc4e32b7362fa44946e43",
-      "size": 492596,
+      "filename": "BloodTrail-v1.2.14.zip",
+      "sha256": "9d6058536e63b430273b337887d580c21f7ca0cdd7419130c0614bf266626ea1",
+      "size": 516834,
       "modid": "bloodtrail",
-      "version": "1.2.12",
+      "version": "1.2.14",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BloodTrail-v1.2.12.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/BloodTrail-v1.2.14.zip"
     },
     {
       "filename": "CarryOn-1.22.0_v1.14.3.zip",
@@ -211,13 +202,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Eotl-The-Shadow-Fantasy-v1.0.3.zip"
     },
     {
-      "filename": "ExpandedFoods_2.0.0-dev.17.zip",
-      "sha256": "13ca68a3cf21d3950c04a5e01ec054b459c2f1e99e62c01f72d2d6b99b879279",
-      "size": 9873478,
+      "filename": "ExpandedFoods_2.0.0-dev.18.zip",
+      "sha256": "2c31f97d8bae69f05d2d8ade687d143e0b7ce48dd6d2fa8d4ba4e3bc7aba5deb",
+      "size": 10197332,
       "modid": "expandedfoods",
-      "version": "2.0.0-dev.17",
+      "version": "2.0.0-dev.18",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ExpandedFoods_2.0.0-dev.17.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ExpandedFoods_2.0.0-dev.18.zip"
     },
     {
       "filename": "ExpandedFoods_ChefsTricks_1.0.0-dev.6.zip",
@@ -238,85 +229,85 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ExpandedFoods_MealsModule_1.0.0-dev.9.zip"
     },
     {
-      "filename": "FA-Gothic 2.2.0.zip",
-      "sha256": "e62a18184483f614a6cf111dd05bd64d8082c23fcbe24ac0d73d293257cfa2fe",
-      "size": 2044632,
+      "filename": "FA-Gothic 2.3.0.zip",
+      "sha256": "f9e485d07fe6bcddbde2eea2e7bc07137a17bfb515d0b709c1eb5bd5f8313ad8",
+      "size": 2031212,
       "modid": "fagothic",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Gothic%202.2.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Gothic%202.3.0.zip"
     },
     {
-      "filename": "FA-Greenwich 2.2.0.zip",
-      "sha256": "935b9a3a21059914d686c665e2e5e02d05c8075d895a1f98bfca7f74ffb0120d",
-      "size": 1544513,
+      "filename": "FA-Greenwich 2.3.0.zip",
+      "sha256": "0350f73916683cbc32613a781c9713da21a7b6ae4dd5c3630f222237884fa77e",
+      "size": 1533779,
       "modid": "fagreenwich",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Greenwich%202.2.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Greenwich%202.3.0.zip"
     },
     {
-      "filename": "FA-Hussar 2.0.0.zip",
-      "sha256": "3d592cb7c16de962fcac44fce7f49513ea078bdcc0fbb5144dac4514c7bdf24f",
-      "size": 2906438,
+      "filename": "FA-Hussar 2.1.0.zip",
+      "sha256": "f51173129d68f57077cbeafc27f77175d18e973bc55eefd9886dafae0b5cb1a1",
+      "size": 2836679,
       "modid": "fahussar",
-      "version": "2.0.0",
-      "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Hussar%202.0.0.zip"
-    },
-    {
-      "filename": "FA-Varangian 2.1.0.zip",
-      "sha256": "92ca208b1c7f60841cfc5ad0a46f2e42f4ed0b030d81c53cbea6681fe7bd54d4",
-      "size": 3624342,
-      "modid": "favarangian",
       "version": "2.1.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Varangian%202.1.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Hussar%202.1.0.zip"
     },
     {
-      "filename": "FACore 1.4.2.zip",
-      "sha256": "9d1bfbc921532b948418e588464c2fbc596dcacd8a76cd8127b11cfcc78a79a9",
-      "size": 3089004,
-      "modid": "facore",
-      "version": "1.4.2",
-      "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FACore%201.4.2.zip"
-    },
-    {
-      "filename": "Footprints-v1.2.14.zip",
-      "sha256": "7c9c30e7fa47b80624a9605914a4351370fb0ceee17bf833cd337054b55d4372",
-      "size": 496786,
-      "modid": "footprints",
-      "version": "1.2.14",
-      "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Footprints-v1.2.14.zip"
-    },
-    {
-      "filename": "Forgotten Armory_Landsknecht v1.2.5.zip",
-      "sha256": "72ac2af59f7851e79e1bd50c307d9db4e31d7ee7597c6dc95af0d91e51322144",
-      "size": 1007639,
+      "filename": "FA-Landsknecht 2.0.0.zip",
+      "sha256": "568e406d71b1d323a89ce8c162682af9e8f84af7f9d38ca5c620f4bcb07c673e",
+      "size": 367976,
       "modid": "falandsknecht",
-      "version": "1.2.5",
+      "version": "2.0.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Forgotten%20Armory_Landsknecht%20v1.2.5.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Landsknecht%202.0.0.zip"
     },
     {
-      "filename": "Forgotten Armory_Templar v1.4.6.zip",
-      "sha256": "db46593ca06f9078cb63abf6a5aa23716d80057d26abd094ed3c9e944bbdda41",
-      "size": 1354398,
+      "filename": "FA-Templar 2.0.1.zip",
+      "sha256": "acb1181a4be3efe2d6fb5a66f7c964fa6af68b229139b518b3a7948d6f703291",
+      "size": 2757499,
       "modid": "fatemplar",
-      "version": "1.4.6",
+      "version": "2.0.1",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Forgotten%20Armory_Templar%20v1.4.6.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Templar%202.0.1.zip"
     },
     {
-      "filename": "FotSA-Pantherinae-v1.2.18.zip",
-      "sha256": "05fed854c50e9e69ac682fc937317aeb8609e0b514b4098f7446891c6e0402c1",
-      "size": 2649284,
-      "modid": "pantherinae",
-      "version": "1.2.18",
+      "filename": "FA-Varangian 2.2.1.zip",
+      "sha256": "4f0566bd876a12013643eedff6e02a93db69634cd5ec8fa6120866e08266a616",
+      "size": 3507594,
+      "modid": "favarangian",
+      "version": "2.2.1",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FotSA-Pantherinae-v1.2.18.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FA-Varangian%202.2.1.zip"
+    },
+    {
+      "filename": "FACore 1.6.0.zip",
+      "sha256": "028acef3d98c4e89a9a383d71e883a33f5cabaf3c29d8b0e05026d891017849e",
+      "size": 3097077,
+      "modid": "facore",
+      "version": "1.6.0",
+      "name": null,
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FACore%201.6.0.zip"
+    },
+    {
+      "filename": "Footprints-v1.2.17.zip",
+      "sha256": "260188725531b1aaf80fe130c3f36fdf509dafee920cded598452eec95d4f008",
+      "size": 518551,
+      "modid": "footprints",
+      "version": "1.2.17",
+      "name": null,
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Footprints-v1.2.17.zip"
+    },
+    {
+      "filename": "FotSA-Pantherinae-v1.2.19.zip",
+      "sha256": "331775506a182aead5bb9d5ae5a62d2f64c695640dc06f673487304d271a94ba",
+      "size": 2649271,
+      "modid": "pantherinae",
+      "version": "1.2.19",
+      "name": null,
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/FotSA-Pantherinae-v1.2.19.zip"
     },
     {
       "filename": "FreeLook_1.0.5.zip",
@@ -373,13 +364,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Molds_v0.3.7.zip"
     },
     {
-      "filename": "NoticeBoard_3.0.4.zip",
-      "sha256": "9139afd50fc1f71ad6dc7ad871f18f9a51a3e2aa2d4cc21f0d0f8004960782f1",
-      "size": 602694,
+      "filename": "NoticeBoard_3.0.5.zip",
+      "sha256": "c61a5f6bc193873cc682039ea51646e0e8f1f7a576a347afa92253b627e18286",
+      "size": 597307,
       "modid": "noticeboard",
-      "version": "3.0.4",
+      "version": "3.0.5",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/NoticeBoard_3.0.4.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/NoticeBoard_3.0.5.zip"
     },
     {
       "filename": "Opine_Upon_Pine_v1.1.0.zip",
@@ -490,13 +481,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/TableExpansion_1.0.3.zip"
     },
     {
-      "filename": "TabletopGames-v4.0.0.zip",
-      "sha256": "273f1c5c6a743bc7b90d744f8298b7ae18a839518358d77866791b0e31dfa61d",
-      "size": 703959,
+      "filename": "TabletopGames-v4.0.1.zip",
+      "sha256": "6f2a3490afde82d65cf92e6594af6418ed5511925987edd2c014c9bf8a512ecb",
+      "size": 704977,
       "modid": "tabletopgames",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/TabletopGames-v4.0.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/TabletopGames-v4.0.1.zip"
     },
     {
       "filename": "TankardsandGoblets_v1.4.4.zip",
@@ -589,13 +580,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/WindowStorage_1.8.25.zip"
     },
     {
-      "filename": "Zipline_1.0.8.zip",
-      "sha256": "e78262b216492fdd20c98e9dc0170e828dec9f3fd73f30e35775d9de146d8cf0",
-      "size": 117363,
+      "filename": "Zipline_1.2.0.zip",
+      "sha256": "726b39039b7c3221a298ca4826eb6b8a8a8e202577ace10b6c1ffb23309cf413",
+      "size": 208890,
       "modid": "zipline",
-      "version": "1.0.8",
+      "version": "1.2.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Zipline_1.0.8.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Zipline_1.2.0.zip"
     },
     {
       "filename": "additivechiseling_0.5.2.zip",
@@ -607,13 +598,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/additivechiseling_0.5.2.zip"
     },
     {
-      "filename": "adventurers-walking-stick-net10_3.0.10.zip",
-      "sha256": "18f8b31e240cfa1757b5ad2ccf70f6fec07eb668db5fa78fa874bb18b3f0a4c3",
-      "size": 1469665,
+      "filename": "adventurers-walking-stick-net10_3.0.12.zip",
+      "sha256": "a20272dd4c711aea684fc97c5f1ebf035793a7ea768929f4390c143eaf02d21e",
+      "size": 1473565,
       "modid": "walkingstick",
-      "version": "3.0.10",
+      "version": "3.0.12",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/adventurers-walking-stick-net10_3.0.10.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/adventurers-walking-stick-net10_3.0.12.zip"
     },
     {
       "filename": "airthermomod_0.5.0.zip",
@@ -643,13 +634,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/algernonsterrainsampler_1.3.0.zip"
     },
     {
-      "filename": "allclasses2.3.2.zip",
-      "sha256": "4dc8002316d30fe6337e0014cb686c5e35159240d0cdbc20d5ddab295425689f",
-      "size": 469423,
+      "filename": "allclasses2.3.3.zip",
+      "sha256": "ac11952ba38e8937898732c24b3d5bec978eaf63de858b16b1c8829f2a65eaf6",
+      "size": 469417,
       "modid": "allclasses",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/allclasses2.3.2.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/allclasses2.3.3.zip"
     },
     {
       "filename": "allhelveworkable_1.0.3.zip",
@@ -760,13 +751,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/betterloot2.0.2.zip"
     },
     {
-      "filename": "bola_2.0.0.zip",
-      "sha256": "130c863e08c096235d2a4954ca92ac0ed7e72c955870efcdb23c33f3d35f118b",
-      "size": 31715,
+      "filename": "bola_2.1.0.zip",
+      "sha256": "2ec477b188989d092128edffa4e0dfee1c45735165779b276fcdf3802d9f46fe",
+      "size": 36572,
       "modid": "bola",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/bola_2.0.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/bola_2.1.0.zip"
     },
     {
       "filename": "bpffcplaceonslabscompatibility.zip",
@@ -805,13 +796,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/buzzwords_1.8.3.zip"
     },
     {
-      "filename": "canjewelry_0.7.13.zip",
-      "sha256": "90dc556bcd4d0ffdcfd1f32ef107195ec9ec592271b474a6fa53461875e950b1",
-      "size": 680678,
+      "filename": "canjewelry_0.8.4.zip",
+      "sha256": "4225a3090328340cf993afe4d744177ba386bfa257c1b4e7cdc2414e4efa34c6",
+      "size": 772386,
       "modid": "canjewelry",
-      "version": "0.7.13",
+      "version": "0.8.4",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/canjewelry_0.7.13.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/canjewelry_0.8.4.zip"
     },
     {
       "filename": "chisel_leaf_1.2.2.zip",
@@ -821,15 +812,6 @@
       "version": "1.2.2",
       "name": null,
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/chisel_leaf_1.2.2.zip"
-    },
-    {
-      "filename": "chiseledgroundplacement_0.2.2.zip",
-      "sha256": "5f051db10a43ad85efd8f86b8005736146bbb42e2b44271caca51f38b7c241d1",
-      "size": 40119,
-      "modid": "chiseledgroundplacement",
-      "version": "0.2.2",
-      "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/chiseledgroundplacement_0.2.2.zip"
     },
     {
       "filename": "chiseledwallmounting_0.3.2.zip",
@@ -904,13 +886,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/crossbowsfork_1.10.1.zip"
     },
     {
-      "filename": "deciduoustrees_2.1.0.zip",
-      "sha256": "11dfe7c71b058a879f055c3cb4ca84a343164d36223464bae989801576ba9de4",
-      "size": 187493,
+      "filename": "deciduoustrees_2.1.4.zip",
+      "sha256": "739bfabd2b86112da07d41c160d3a0cd46dbb58285ae167e093753237ea9ed25",
+      "size": 191245,
       "modid": "deciduoustrees",
-      "version": "2.1.0",
+      "version": "2.1.4",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/deciduoustrees_2.1.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/deciduoustrees_2.1.4.zip"
     },
     {
       "filename": "densegroundstorage_0.3.3.zip",
@@ -922,22 +904,22 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/densegroundstorage_0.3.3.zip"
     },
     {
-      "filename": "electricalprogressivebasics_3.3.1.zip",
-      "sha256": "b0904e4c80871b8af26fc8559309e218fb13dfbe313a0a0ac9c8842dd20eb13e",
-      "size": 1437296,
+      "filename": "electricalprogressivebasics_3.4.0.zip",
+      "sha256": "8d5a8fbf43d98c317d9eb7433551669d5bbcfe91af3b1442e0e8adfc5e733a9d",
+      "size": 1516106,
       "modid": "electricalprogressivebasics",
-      "version": "3.3.1",
+      "version": "3.4.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/electricalprogressivebasics_3.3.1.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/electricalprogressivebasics_3.4.0.zip"
     },
     {
-      "filename": "electricalprogressivecore_3.3.0.zip",
-      "sha256": "3903f5f03561fbf24b06578fb3c0f545ee1b18709819c28951027731767a6e2c",
-      "size": 154495,
+      "filename": "electricalprogressivecore_3.4.0.zip",
+      "sha256": "9611b2b56a80d5189ca6e362dc8c624d5ec91137dc8cea9f6e6914b50a6ee1db",
+      "size": 197480,
       "modid": "electricalprogressivecore",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/electricalprogressivecore_3.3.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/electricalprogressivecore_3.4.0.zip"
     },
     {
       "filename": "evilinteractionrangehack.zip",
@@ -949,13 +931,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/evilinteractionrangehack.zip"
     },
     {
-      "filename": "expanded_matter-3.8.2.zip",
-      "sha256": "0cb3edda5c760730efc250278c0dbd34ddf883870b3e9d6e5623fcc03695f84c",
-      "size": 325387,
+      "filename": "expanded_matter-3.8.3.zip",
+      "sha256": "47af295647dfb2d6198b30265198c893935efb23893a6aed8d93c0ae6e0bfb45",
+      "size": 326924,
       "modid": "em",
-      "version": "3.8.2",
+      "version": "3.8.3",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/expanded_matter-3.8.2.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/expanded_matter-3.8.3.zip"
     },
     {
       "filename": "extendedcreation_1.2.5.zip",
@@ -1021,29 +1003,29 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/foodshelves_3.1.1.zip"
     },
     {
-      "filename": "gourmand_1.9.5.zip",
-      "sha256": "c36fc3194655b67a1367ed3f6e606dbef2cbd0d244edc14db8e64daa0e05ba23",
-      "size": 145505,
+      "filename": "gourmand_1.9.7.zip",
+      "sha256": "570a624dafd934d40e7a3ac483148158a71d16808199813fdcb2416da8c63723",
+      "size": 145685,
       "modid": "gourmand",
-      "version": "1.9.5",
+      "version": "1.9.7",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/gourmand_1.9.5.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/gourmand_1.9.7.zip"
     },
     {
-      "filename": "improvedhandbookrecipesfork-1227.0.5.zip",
-      "sha256": "dbb35708b523a4d083bf032f8a7c593a58e633935b2194037b11e138310f768c",
-      "size": 200744,
+      "filename": "improvedhandbookrecipesfork-1227.0.7.zip",
+      "sha256": "88d79b1baa56666d524708645da402c8946ecd32f3d65232dbd47ff7a50dd9ca",
+      "size": 220292,
       "modid": "improvedhandbookrecipesfork",
-      "version": "1227.0.5",
+      "version": "1227.0.7",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/improvedhandbookrecipesfork-1227.0.5.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/improvedhandbookrecipesfork-1227.0.7.zip"
     },
     {
       "filename": "integratedmodmanager.zip",
-      "sha256": "2402492b727616337c63c5358dce3a49791e894f5d0aa5805bd89663e4287eba",
-      "size": 276487,
+      "sha256": "615ffe1ceefaa4804daa18dfd19bd8946728a07dd8855ed8b44c193da344c2bc",
+      "size": 278579,
       "modid": "integratedmodmanager",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "name": null,
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/integratedmodmanager.zip"
     },
@@ -1084,13 +1066,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/labeledtrunk-1.1.13.zip"
     },
     {
-      "filename": "leaflitter_1.4.1.zip",
-      "sha256": "3be93b54f356e0ae043bf4c8b7322f559131e2c5cbfa8946501e32fbd28b4d68",
-      "size": 430591,
+      "filename": "leaflitter_2.0.0.zip",
+      "sha256": "02ad14be7b5c07a6ff3794e44008a1862767b5eb718afccd8a0d7eddd6d1879f",
+      "size": 689070,
       "modid": "leaflitter",
-      "version": "1.4.1",
+      "version": "2.0.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/leaflitter_1.4.1.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/leaflitter_2.0.0.zip"
     },
     {
       "filename": "millwright_1.3.5.zip",
@@ -1120,22 +1102,22 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ndlwoodentorchholder_3.1.0.zip"
     },
     {
-      "filename": "overhaulliblegacycompat_1.2.15.zip",
-      "sha256": "d9cfda41a304f7c8d09ac90159a27c29bed2934193feb22c5dadfa4ee5386de7",
-      "size": 907083,
+      "filename": "overhaulliblegacycompat_1.2.17.zip",
+      "sha256": "ff2ffa8514825c4a6a681d28565cef4b0c60252acfb574dc6349d870afeee4fa",
+      "size": 907246,
       "modid": "overhaulliblegacycompat",
-      "version": "1.2.15",
+      "version": "1.2.17",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/overhaulliblegacycompat_1.2.15.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/overhaulliblegacycompat_1.2.17.zip"
     },
     {
-      "filename": "panningmachine_1.2.6.zip",
-      "sha256": "3c25aaad229a28f6d3b2ba7f30a5e73bb0ce78fd34e44dc63d8a7a816ac13de7",
-      "size": 175924,
+      "filename": "panningmachine_1.2.7.zip",
+      "sha256": "c69c9e41cbf89dcae760d2796632062cfb5b000115dfe24be9a5b4b279e1c280",
+      "size": 176206,
       "modid": "panningmachine",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/panningmachine_1.2.6.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/panningmachine_1.2.7.zip"
     },
     {
       "filename": "papierspeints1-0-1.zip",
@@ -1156,13 +1138,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/petai_v5.1.2.zip"
     },
     {
-      "filename": "placeitanywhere_0.7.9.zip",
-      "sha256": "380503fe476aead2dc086fc488d7178eaa866ddc5c4e8220b835cd393d1193f8",
-      "size": 37534,
+      "filename": "placeitanywhere_0.7.10.zip",
+      "sha256": "67cbeddebe071027ef24712f3e01ce8b21a78633488f43c3fafd24f961f6445e",
+      "size": 38259,
       "modid": "placeitanywhere",
-      "version": "0.7.9",
+      "version": "0.7.10",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/placeitanywhere_0.7.9.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/placeitanywhere_0.7.10.zip"
     },
     {
       "filename": "placeonslabs_1.2.0.zip",
@@ -1192,22 +1174,22 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/quiversfork_0.9.32.zip"
     },
     {
-      "filename": "realsmoke_1.3.1.zip",
-      "sha256": "c3e5fe270a2ee619e21c77b7582fad78f7b8c4a3ae184b43e15d0a0f173d2918",
-      "size": 481974,
+      "filename": "realsmoke_2.0.0.zip",
+      "sha256": "f0d1d16809ad49fbc586074642078bbb7f3d6d5ce843734b6914e2840535bddb",
+      "size": 432058,
       "modid": "realsmoke",
-      "version": "1.3.1",
+      "version": "2.0.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/realsmoke_1.3.1.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/realsmoke_2.0.0.zip"
     },
     {
-      "filename": "regalia_v.1.8.2.zip",
-      "sha256": "840a79186557ff8032f15f7086350dfb5200ca61d6eb7de2c7f36d40aa9e0e14",
-      "size": 973779,
+      "filename": "regalia_v.1.8.3.zip",
+      "sha256": "60857ff675e42d7f6e119777d087a55c01204f1c82a9ec08fe874740901b503f",
+      "size": 983197,
       "modid": "regalia",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/regalia_v.1.8.2.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/regalia_v.1.8.3.zip"
     },
     {
       "filename": "scaffolding_1.3.1.zip",
@@ -1219,13 +1201,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/scaffolding_1.3.1.zip"
     },
     {
-      "filename": "scarecrow_v1.8.2.zip",
-      "sha256": "5bb28949ef7f369fd23ffe2fa717263206fb8016178f54eb703f7cb371cc6274",
-      "size": 115579,
+      "filename": "scarecrow_v1.9.4.zip",
+      "sha256": "1c8b9177d30db301892ad345099e51710049b0500e1087138f8608f13f5a822c",
+      "size": 232870,
       "modid": "scarecrow",
-      "version": "1.8.2",
+      "version": "1.9.4",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/scarecrow_v1.8.2.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/scarecrow_v1.9.4.zip"
     },
     {
       "filename": "scrollbarcreativeinventorytabs.zip",
@@ -1237,13 +1219,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/scrollbarcreativeinventorytabs.zip"
     },
     {
-      "filename": "shelfobsessed_v2.2.1.zip",
-      "sha256": "19272e2593195e5f0df3745d362c0e636a643988049f8c39f08b2e4f514f59f6",
-      "size": 1510356,
+      "filename": "shelfobsessed_v2.2.2.zip",
+      "sha256": "c63a03bf916863aeface902ea862a0cb15290e1399a482921b8f23a43bb753de",
+      "size": 1509945,
       "modid": "shelfobsessed",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/shelfobsessed_v2.2.1.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/shelfobsessed_v2.2.2.zip"
     },
     {
       "filename": "snowshoesforked_2.3.1.zip",
@@ -1300,13 +1282,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/tailors_delight-2.2.2.zip"
     },
     {
-      "filename": "teapotsgiantboar_1.1.0.zip",
-      "sha256": "a73ad4b1106be3a5a17bd1bf544b5bd120145d164001b81edd6f8177531e9b20",
-      "size": 727394,
+      "filename": "teapotsgiantboar_1.1.1.zip",
+      "sha256": "855c53089f6b37b77c148bf1d197b0bab6f29286711d7cac3d2d067c44fb96d0",
+      "size": 776738,
       "modid": "teapotsgiantboar",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/teapotsgiantboar_1.1.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/teapotsgiantboar_1.1.1.zip"
     },
     {
       "filename": "translocatorengineeringredux_1.6.7.zip",
@@ -1390,13 +1372,13 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/vsinstrumentsredux_2.3.0.zip"
     },
     {
-      "filename": "vsroofing_2.1.1.zip",
-      "sha256": "8d4cc26db0dd2275537c93e0842c9be220a329c920754c5a4ced8abf49925521",
-      "size": 2937210,
+      "filename": "vsroofing_2.1.2.zip",
+      "sha256": "afa29374f4136139ab48e724a89ad071f0ffc7a3f523815c1b64aa2fca8bce56",
+      "size": 2940800,
       "modid": "vsroofing",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/vsroofing_2.1.1.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/vsroofing_2.1.2.zip"
     },
     {
       "filename": "wanderers-sketchbook-net10-2.0.6.zip",
@@ -1418,10 +1400,10 @@
     },
     {
       "filename": "yangtransport.zip",
-      "sha256": "c73b5d2e99799911688afce9654af715362c9848b90258a7989720f7aa6cb15a",
-      "size": 2090234,
+      "sha256": "ca7e721c3bef247a8effff10696b5e4b3b6c12cbb37f9e96b6a81192adefc25b",
+      "size": 2091474,
       "modid": "yangtransport",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "name": null,
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/yangtransport.zip"
     },

@@ -1,12 +1,12 @@
 Name,Link,Category,Section,On server,Note,ModID,Availability,Server version
-Adventurer's Walking Stick,https://mods.vintagestory.at/show/mod/34545,Utility,1.22,yes,available for 1.22 (installs on update),walkingstick,available,3.0.10
+Adventurer's Walking Stick,https://mods.vintagestory.at/show/mod/34545,Utility,1.22,yes,available for 1.22 (installs on update),walkingstick,available,3.0.12
 Papiers Peints,https://mods.vintagestory.at/show/mod/40762,Cosmetics,1.21,yes,no 1.22 build yet — 1.21 build likely works (installs),papierspeints,likely,1.0.1
 Salty´s Bird´s Eye,https://mods.vintagestory.at/birdseye,QoL,1.22,no,available for 1.22 (installs on update),birdseye,available,0.1.4
 AE Titanium Tools Reborn,https://mods.vintagestory.at/aetstoolsreborn,Crafting,1.22,yes,available for 1.22 (installs on update),tstools,available,3.1.2
 Natural Foliage,https://mods.vintagestory.at/naturalfoliage,Cosmetics,optional,no,available for 1.22 (installs on update),naturalfoliage,available,0.0.4
 Alchemy,https://mods.vintagestory.at/alchemy,Magic,1.22,yes,available for 1.22 (installs on update),alchemy,available,2.1.25
 Coriaender Shaders,https://mods.vintagestory.at/coriaendershaders,Graphics,optional,no,available for 1.22 (installs on update),coriaendershaders,available,
-All Classes,https://mods.vintagestory.at/allclasses,Cosmetics,1.22,yes,available for 1.22 (installs on update),allclasses,available,2.3.2
+All Classes,https://mods.vintagestory.at/allclasses,Cosmetics,1.22,yes,available for 1.22 (installs on update),allclasses,available,2.3.3
 Status Hud Continued,https://mods.vintagestory.at/statushudcont,Utility,optional,no,available for 1.22 (installs on update),statushudcont,available,4.4.0
 Animal cages,https://mods.vintagestory.at/animalcages,Utility,1.22,yes,available for 1.22 (installs on update),animalcages,available,5.0.1
 Real Grapes,https://mods.vintagestory.at/realgrapes,Worldgen,1.21,no,available for 1.22 (installs on update),apegrapes,available,1.4.0
@@ -17,50 +17,50 @@ Sammiches,https://mods.vintagestory.at/sammiches,Food,1.21,yes,available for 1.2
 Better Sticks,https://mods.vintagestory.at/show/mod/8859,Utility,1.22,yes,available for 1.22 (installs on update),bettersticks,available,1.2.1
 BetterEr Prospecting,https://mods.vintagestory.at/bettererprospecting,QoL,1.22,yes,available for 1.22 (installs on update),bettererprospecting,available,3.4.12
 Storage Options,https://mods.vintagestory.at/storageoptions,Storage,1.21,no,outdated — marked incompatible with current server setup; monitoring for updates,storageoptions,outdated,
-BetterRuins,https://mods.vintagestory.at/betterruins,Worldgen,1.22,yes,available for 1.22 (installs on update),betterruins,available,0.6.4
-Blood Trail,https://mods.vintagestory.at/bloodtrail,Other,1.22,yes,available for 1.22 (installs on update),bloodtrail,available,1.2.12
-Bola,https://mods.vintagestory.at/bola,Weapons,1.22,yes,available for 1.22 (installs on update),bola,available,2.0.0
+BetterRuins,https://mods.vintagestory.at/betterruins,Worldgen,1.22,yes,available for 1.22 (installs on update),betterruins,available,0.6.5
+Blood Trail,https://mods.vintagestory.at/bloodtrail,Other,1.22,yes,available for 1.22 (installs on update),bloodtrail,available,1.2.14
+Bola,https://mods.vintagestory.at/bola,Weapons,1.22,yes,available for 1.22 (installs on update),bola,available,2.1.0
 Bricklayers,https://mods.vintagestory.at/bricklayers,Cosmetics,1.22,yes,available for 1.22 (installs on update),bricklayers,available,3.3.4
 Butchering,https://mods.vintagestory.at/butchering,Crafting,1.22,yes,available for 1.22 (installs on update),butchering,available,1.14.3
 Buzzwords,https://mods.vintagestory.at/buzzwords,Accessibility,1.22,yes,available for 1.22 (installs on update),buzzwords,available,1.8.3
-C&N Jewelry,https://mods.vintagestory.at/canjewelry,Utility,1.22,yes,available for 1.22 (installs on update),canjewelry,available,0.7.13
+C&N Jewelry,https://mods.vintagestory.at/canjewelry,Utility,1.22,yes,available for 1.22 (installs on update),canjewelry,available,0.8.4
 Scaffolding,https://mods.vintagestory.at/scafolding,QoL,1.21,yes,available for 1.22 (installs on update),scaffolding,available,1.3.1
 Carry On,https://mods.vintagestory.at/carryon,Storage,1.22,yes,available for 1.22 (installs on update),carryon,available,1.14.3
 Darce's Drifters Redone,https://mods.vintagestory.at/darcesdriftersredone,Creatures,1.22,yes,available for 1.22 (installs on update),darcesdriftersredone,available,1.3.0
 Diverse Diets,https://mods.vintagestory.at/diversediets,Utility,1.22,yes,available for 1.22 (installs on update),diversediets,available,1.0.5
 The Art of Pies,https://mods.vintagestory.at/theartofpies,Cosmetics,1.21,yes,no 1.22 build yet — 1.21 build likely works (installs),theartofpie,likely,2.1.0
-Electrical Progressive: Basics,https://mods.vintagestory.at/electricalprogressivebasics,Technology,1.22,yes,available for 1.22 (installs on update),electricalprogressivebasics,available,3.3.1
+Electrical Progressive: Basics,https://mods.vintagestory.at/electricalprogressivebasics,Technology,1.22,yes,available for 1.22 (installs on update),electricalprogressivebasics,available,3.4.0
 Better Loot,https://mods.vintagestory.at/betterloot,QoL,1.21,yes,available for 1.22 (installs on update),betterloot,available,2.0.2
-Fauna of the Stone Age: Pantherinae,https://mods.vintagestory.at/pantherinae,Crafting,1.22,yes,available for 1.22 (installs on update),pantherinae,available,1.2.18
+Fauna of the Stone Age: Pantherinae,https://mods.vintagestory.at/pantherinae,Crafting,1.22,yes,available for 1.22 (installs on update),pantherinae,available,1.2.19
 Food Shelves,https://mods.vintagestory.at/foodshelves,Storage,1.22,yes,available for 1.22 (installs on update),foodshelves,available,3.1.1
-Footprints,https://mods.vintagestory.at/footprints,Other,1.22,yes,available for 1.22 (installs on update),footprints,available,1.2.14
-Forgotten Armory: Gothic style,https://mods.vintagestory.at/show/mod/25580,Cosmetics,1.22,yes,available for 1.22 (installs on update),fagothic,available,2.2.0
-Forgotten Armory: Landsknechts,https://mods.vintagestory.at/show/mod/27605,Cosmetics,1.22,yes,available for 1.22 (installs on update),falandsknecht,available,1.2.5
-Forgotten Armory: Templar Style,https://mods.vintagestory.at/show/mod/26077,Cosmetics,1.22,yes,available for 1.22 (installs on update),fatemplar,available,1.4.6
-Gourmand,https://mods.vintagestory.at/show/mod/14390,Other,1.22,yes,available for 1.22 (installs on update),gourmand,available,1.9.5
+Footprints,https://mods.vintagestory.at/footprints,Other,1.22,yes,available for 1.22 (installs on update),footprints,available,1.2.17
+Forgotten Armory: Gothic style,https://mods.vintagestory.at/show/mod/25580,Cosmetics,1.22,yes,available for 1.22 (installs on update),fagothic,available,2.3.0
+Forgotten Armory: Landsknechts,https://mods.vintagestory.at/show/mod/27605,Cosmetics,1.22,yes,available for 1.22 (installs on update),falandsknecht,available,2.0.0
+Forgotten Armory: Templar Style,https://mods.vintagestory.at/show/mod/26077,Cosmetics,1.22,yes,available for 1.22 (installs on update),fatemplar,available,2.0.1
+Gourmand,https://mods.vintagestory.at/show/mod/14390,Other,1.22,yes,available for 1.22 (installs on update),gourmand,available,1.9.7
 Immersive Fibercraft,https://mods.vintagestory.at/show/mod/34327,Crafting,1.22,yes,available for 1.22 (installs on update),hpspinningwheel,available,1.2.14
 Millwright,https://mods.vintagestory.at/millwright,QoL,1.22,yes,available for 1.22 (installs on update),millwright,available,1.3.5
 NDL Wooden Torch Holders,https://mods.vintagestory.at/ndlwoodentorchholders,Utility,1.22,yes,available for 1.22 (installs on update),ndlwoodentorchholder,available,3.1.0
-Notice Board,https://mods.vintagestory.at/noticeboard,Utility,1.22,yes,available for 1.22 (installs on update),noticeboard,available,3.0.4
+Notice Board,https://mods.vintagestory.at/noticeboard,Utility,1.22,yes,available for 1.22 (installs on update),noticeboard,available,3.0.5
 Place On Slabs,https://mods.vintagestory.at/show/mod/38090,QoL,1.22,yes,available for 1.22 (installs on update),placeonslabs,available,1.2.0
 ProspectTogether,https://mods.vintagestory.at/prospecttogether,Other,1.22,yes,available for 1.22 (installs on update),prospecttogether,available,2.2.1
 QP's Chisel Tools,https://mods.vintagestory.at/chiseltools,Utility,1.22,yes,available for 1.22 (installs on update),chiseltools,available,1.17.9
-Real Smoke,https://mods.vintagestory.at/realsmoke,Graphics,1.22,yes,available for 1.22 (installs on update),realsmoke,available,1.3.1
-Scarecrow,https://mods.vintagestory.at/scarecrow,Creatures,1.22,yes,available for 1.22 (installs on update),scarecrow,available,1.8.2
-Shelf Obsessed,https://mods.vintagestory.at/shelfobsessed,Storage,1.22,yes,available for 1.22 (installs on update),shelfobsessed,available,2.2.1
+Real Smoke,https://mods.vintagestory.at/realsmoke,Graphics,1.22,yes,available for 1.22 (installs on update),realsmoke,available,2.0.0
+Scarecrow,https://mods.vintagestory.at/scarecrow,Creatures,1.22,yes,available for 1.22 (installs on update),scarecrow,available,1.9.4
+Shelf Obsessed,https://mods.vintagestory.at/shelfobsessed,Storage,1.22,yes,available for 1.22 (installs on update),shelfobsessed,available,2.2.2
 Sortable Storage,https://mods.vintagestory.at/sortablestorage,QoL,1.22,yes,available for 1.22 (installs on update),sortablestorage,available,3.0.0
 Stone Bake Oven,https://mods.vintagestory.at/stonebakeoven,Food,1.22,yes,available for 1.22 (installs on update),stonebakeoven,available,1.4.0
 Stone Railings,https://mods.vintagestory.at/stonerailings,Cosmetics,1.22,yes,available for 1.22 (installs on update),stonerailings,available,1.4.0
-Tabletop Games,https://mods.vintagestory.at/tabletopgames,Utility,1.22,yes,available for 1.22 (installs on update),tabletopgames,available,4.0.0
+Tabletop Games,https://mods.vintagestory.at/tabletopgames,Utility,1.22,yes,available for 1.22 (installs on update),tabletopgames,available,4.0.1
 "Tankards, Goblets and More!",https://mods.vintagestory.at/tankardsandgoblets,Food,1.22,yes,available for 1.22 (installs on update),tankardsandgoblets,available,1.4.4
 Translocator Engineering - Redux,https://mods.vintagestory.at/translocatorengineeringredux,Technology,1.22,yes,available for 1.22 (installs on update),translocatorengineeringredux,available,1.6.7
-VS Roofing Mod,https://mods.vintagestory.at/show/mod/30143,Utility,1.22,yes,available for 1.22 (installs on update),vsroofing,available,2.1.1
+VS Roofing Mod,https://mods.vintagestory.at/show/mod/30143,Utility,1.22,yes,available for 1.22 (installs on update),vsroofing,available,2.1.2
 Window Storage,https://mods.vintagestory.at/windowstorage,Storage,1.22,yes,not on ModDB / link unresolved,windowstorage,not-found,1.8.25
 Tailor's Delight,https://mods.vintagestory.at/tailorsdelight,Cosmetics,1.22,yes,available for 1.22 (installs on update),tailorsdelight,available,2.2.2
 Cartwright´s Caravan,https://mods.vintagestory.at/cartwrightscaravan,Storage,1.22,yes,available for 1.22 (installs on update),cartwrightscaravan,available,1.9.1
 Chiseled Block Retention,https://mods.vintagestory.at/cbr,QoL,1.22,yes,available for 1.22 (installs on update),cbr,available,2.0.1
-Expanded Foods: Core 2.0.0-dev.18,https://mods.vintagestory.at/expandedfoods,Utility,1.22,yes,available for 1.22 (installs on update),expandedfoods,available,2.0.0-dev.17
-A Culinary Artillery 2.0.0-dev.32,https://mods.vintagestory.at/aculinaryartillery,Technology,1.22,yes,available for 1.22 (installs on update),aculinaryartillery,available,2.0.0-dev.28
+Expanded Foods: Core 2.0.0-dev.18,https://mods.vintagestory.at/expandedfoods,Utility,1.22,yes,available for 1.22 (installs on update),expandedfoods,available,2.0.0-dev.18
+A Culinary Artillery 2.0.0-dev.32,https://mods.vintagestory.at/aculinaryartillery,Technology,1.22,yes,available for 1.22 (installs on update),aculinaryartillery,available,2.0.0-dev.32
 Spyglass,https://mods.vintagestory.at/spyglass,Technology,1.22,yes,available for 1.22 (installs on update),spyglass,available,0.6.1
 Useful Traders,https://mods.vintagestory.at/show/mod/19225,QoL,1.22,yes,available for 1.22 (installs on update),usefultraders,available,2.5.4
 ImGui,https://mods.vintagestory.at/imgui,Misc.,1.22,yes,available for 1.22 (installs on update),vsimgui,available,1.2.7
@@ -74,7 +74,6 @@ Salty´s Furnitures: TrashBinned,https://mods.vintagestory.at/trashbinned,QoL,1.
 Composter [Finished],https://mods.vintagestory.at/composter,Utility,1.22,yes,available for 1.22 (installs on update),composter,available,1.2.2
 Amphorae,https://mods.vintagestory.at/amphorae,Crafting,1.22,yes,available for 1.22 (installs on update),amphorae,available,1.0.2
 Extra Info,https://mods.vintagestory.at/extrainfo,Utility,1.22,no,available for 1.22 (installs on update),extrainfo,available,2.2.1
-Improved Handbook Recipe Helper,https://mods.vintagestory.at/improvedhandbookrecipesfork,Utility,1.22,no,available for 1.22 (installs on update),improvedhandbookrecipesfork,available,1227.0.5
 Stone Quarry Standalone Repack,https://mods.vintagestory.at/stonequarystandalonerepack,Other,1.22,yes,available for 1.22 (installs on update),stonequarryrepckfipil,available,3.6.3
 Salty's Free Look,https://mods.vintagestory.at/freelook,Other,1.22,yes,available for 1.22 (installs on update),freelook,available,1.0.5
 Salty´s Movement: Crawl & Dive,https://mods.vintagestory.at/crawlanddive,Other,1.22,yes,available for 1.22 (installs on update),crawlanddive,available,0.2.5
@@ -87,8 +86,8 @@ Salty´s Workshop: Scythe Fix,https://mods.vintagestory.at/fixscythe,QoL,1.22,ye
 Stick Step Sounds,https://mods.vintagestory.at/stickstepsounds,Other,optional,no,available for 1.22 (installs on update),stickstepsounds,available,
 Better Crates,https://mods.vintagestory.at/bettercrates,Storage,1.22,yes,available for 1.22 (installs on update),bettercrates,available,1.10.0
 Attribute Rendering Library,https://mods.vintagestory.at/attributerenderinglibrary,Library,1.22,yes,available for 1.22 (installs on update),attributerenderinglibrary,available,3.2.0
-Electrical Progressive: Core,https://mods.vintagestory.at/electricalprogressivecore,Library,1.22,yes,available for 1.22 (installs on update),electricalprogressivecore,available,3.3.0
-Expanded Matter,https://mods.vintagestory.at/em,Worldgen,1.22,yes,available for 1.22 (installs on update),em,available,3.8.2
+Electrical Progressive: Core,https://mods.vintagestory.at/electricalprogressivecore,Library,1.22,yes,available for 1.22 (installs on update),electricalprogressivecore,available,3.4.0
+Expanded Matter,https://mods.vintagestory.at/em,Worldgen,1.22,yes,available for 1.22 (installs on update),em,available,3.8.3
 JSON Patches lib,https://mods.vintagestory.at/jsonpatcheslib,Library,1.22,yes,available for 1.22 (installs on update),jsonpatcheslib,available,1.5.9
 Molds,https://mods.vintagestory.at/molds,Technology,1.22,yes,available for 1.22 (installs on update),molds,available,0.3.7
 Window Storage Lib,https://mods.vintagestory.at/windowstoragelib,Library,1.22,yes,not on ModDB / link unresolved,windowstoragelib,not-found,1.2.7
@@ -111,32 +110,31 @@ Crossbows Fork,https://mods.vintagestory.at/crossbowsfork,Weapons,1.22,yes,avail
 Firearms fork,https://mods.vintagestory.at/firearmsfork,Weapons,1.22,yes,available for 1.22 (installs on update),firearmsfork,available,1.10.2
 Player Corpse (Azu Modded),https://mods.vintagestory.at/playercorpseforkedazu,Utility,1.22,yes,available for 1.22 (installs on update),playercorpseforkedazu,available,1.16.0
 Quivers and Sheaths Fork,https://mods.vintagestory.at/quiversfork,Weapons,1.22,yes,available for 1.22 (installs on update),quiversfork,available,0.9.32
-Overhaul lib legacy compatibility,https://mods.vintagestory.at/overhaulliblegacycompat,Utility,1.22,yes,available for 1.22 (installs on update),overhaulliblegacycompat,available,1.2.15
+Overhaul lib legacy compatibility,https://mods.vintagestory.at/overhaulliblegacycompat,Utility,1.22,yes,available for 1.22 (installs on update),overhaulliblegacycompat,available,1.2.17
 Animations lib,https://mods.vintagestory.at/animationslib,Weapons,1.22,yes,"available for 1.22 (Draft on ModDB — pinned download, installs on update)",animationslib,available,0.0.2
 Chisel Leaf,https://mods.vintagestory.at/chiselleaf,Crafting,1.22,yes,available for 1.22 (installs on update),chiselleaf,available,1.2.2
 Unnerfed Flowers,https://mods.vintagestory.at/show/mod/47392,Flora,1.22,yes,available for 1.22 (installs on update),unnerfedflowers,available,1.0.0
 Config lib,https://mods.vintagestory.at/configlib,Other,1.22,yes,available for 1.22 (installs on update),configlib,available,1.13.2
 Wanderer's Sketchbook,https://mods.vintagestory.at/show/mod/42149,Technology,1.22,yes,available for 1.22 (installs on update),arthursjournal,available,2.0.6
 Echoes of the Lens: The Shadow Fantasy,https://mods.vintagestory.at/show/mod/46214,Fantasy,1.22,yes,available for 1.22 (installs on update),elshadowsp,available,1.0.3
-Forgotten Armory: Hussar style,https://mods.vintagestory.at/show/mod/31411,Cosmetics,1.22,yes,available for 1.22 (installs on update),fahussar,available,2.0.0
-Forgotten Armory: Varangian Style,https://mods.vintagestory.at/show/mod/38338,Cosmetics,1.22,yes,available for 1.22 (installs on update),favarangian,available,2.1.0
-Forgotten Armory: Greenwich style,https://mods.vintagestory.at/show/mod/25550,Cosmetics,1.22,yes,available for 1.22 (installs on update),fagreenwich,available,2.2.0
+Forgotten Armory: Hussar style,https://mods.vintagestory.at/show/mod/31411,Cosmetics,1.22,yes,available for 1.22 (installs on update),fahussar,available,2.1.0
+Forgotten Armory: Varangian Style,https://mods.vintagestory.at/show/mod/38338,Cosmetics,1.22,yes,available for 1.22 (installs on update),favarangian,available,2.2.1
+Forgotten Armory: Greenwich style,https://mods.vintagestory.at/show/mod/25550,Cosmetics,1.22,yes,available for 1.22 (installs on update),fagreenwich,available,2.3.0
 VS AIRSHIP MOD,https://mods.vintagestory.at/vsairshipmod,Technology,1.22,yes,available for 1.22 (installs on update),vsairshipmod,available,1.1.4
 Clayworks,https://mods.vintagestory.at/clayworks,Cosmetics,1.22,yes,available for 1.22 (installs on update),clayworks,available,0.6.1
 Resonator Overhaul ,https://mods.vintagestory.at/show/mod/58027,Server-Specific,1.22,yes,available for 1.22 (installs on update),resonatoroverhaul,available,1.4.1
 VS Instruments Redux,https://mods.vintagestory.at/show/mod/61428,Technology,1.22,yes,available for 1.22 (installs on update),vsinstrumentsredux,available,2.3.0
 Chonky Vessels,https://mods.vintagestory.at/show/mod/44504,Storage,1.22,yes,available for 1.22 (installs on update),chonkyvessels,available,1.5.9
-Zipline,https://mods.vintagestory.at/zipline,QoL,1.22,yes,available for 1.22 (installs on update),zipline,available,1.0.8
+Zipline,https://mods.vintagestory.at/zipline,QoL,1.22,yes,available for 1.22 (installs on update),zipline,available,1.2.0
 Self-Recording Thermometer,https://mods.vintagestory.at/airthermomod,Utility,1.22,yes,available for 1.22 (installs on update),airthermomod,available,0.5.0
 Arrow Barrels,https://mods.vintagestory.at/arrowbarrels,Utility,1.22,yes,available for 1.22 (installs on update),arrowbarrels,available,1.5.1
 More Lanterns,https://mods.vintagestory.at/apelanterns,Cosmetics,1.22,yes,available for 1.22 (installs on update),apelanterns,available,1.4.4
 More Beams,https://mods.vintagestory.at/morebeams,Cosmetics,1.22,yes,available for 1.22 (installs on update),apebeams,available,1.3.1
 Translocator Map Marker,https://mods.vintagestory.at/translocatormarker,Utility,1.22,yes,available for 1.22 (installs on update),translocatormarker,available,0.0.4
-Regalia,https://mods.vintagestory.at/regalia,Cosmetics,1.22,yes,available for 1.22 (installs on update),regalia,available,1.8.2
-Improved Handbook Recipe Helper,https://mods.vintagestory.at/show/mod/47215,Utility,1.22,yes,available for 1.22 (installs on update),improvedhandbookrecipesfork,available,1227.0.5
+Regalia,https://mods.vintagestory.at/regalia,Cosmetics,1.22,yes,available for 1.22 (installs on update),regalia,available,1.8.3
+Improved Handbook Recipe Helper,https://mods.vintagestory.at/show/mod/47215,Utility,1.22,yes,available for 1.22 (installs on update),improvedhandbookrecipesfork,available,1227.0.7
 Dense Ground Storage,https://mods.vintagestory.at/densegroundstorage,Storage,1.22,yes,available for 1.22 (installs on update),densegroundstorage,available,0.3.3
 Chiseled Wall Mounting,https://mods.vintagestory.at/chiseledwallmounting,Chisel,1.22,yes,available for 1.22 (installs on update),chiseledwallmounting,available,0.3.2
-Chiseled Ground Placement,https://mods.vintagestory.at/chiseledgroundplacement,Chisel,1.22,yes,available for 1.22 (installs on update),chiseledgroundplacement,available,0.2.2
 Additive Chiseling,https://mods.vintagestory.at/additivechiseling,Chisel,1.22,yes,available for 1.22 (installs on update),additivechiseling,available,0.5.2
 Real Smoke & QP's Chisel Tools Compatibility Patch 1.22,https://mods.vintagestory.at/realsmokeqp,Compatibility,1.22,yes,available for 1.22 (installs on update),realsmokeqppatch,available,1.0.1
 OptiTime,https://mods.vintagestory.at/optitime,Utility,optional,no,available for 1.22 (installs on update),optitime,available,1.5.17
@@ -145,9 +143,9 @@ Tungsten,https://mods.vintagestory.at/tungsten,Utility,1.22,yes,available for 1.
 Local Only E2E Test,https://mods.vintagestory.at/__test_local_only_e2e__,Other,optional,no,not on ModDB / link unresolved,__test_local_only_e2e__,not-found,
 Fablewood Foods,https://mods.vintagestory.at/fablewoodfoods,Food,1.22,yes,available for 1.22 (installs on update),fablewoodfoods,available,1.0.5
 Long term food,https://mods.vintagestory.at/longtermfood,Worldgen,1.22,yes,available for 1.22 (installs on update),long-term_food,available,0.7.3
-Yang's Transport Tycoon,https://mods.vintagestory.at/yangtransport,Technology,1.22,yes,available for 1.22 (installs on update),yangtransport,available,1.0.4
+Yang's Transport Tycoon,https://mods.vintagestory.at/yangtransport,Technology,1.22,yes,available for 1.22 (installs on update),yangtransport,available,1.0.5
 Flow Field Collisions,https://mods.vintagestory.at/show/mod/43422,Utility,1.22,yes,available for 1.22 (installs on update),collisionflowfields,available,1.2.2
-Integrated Mod Manager,https://mods.vintagestory.at/imm,Accessibility,1.22,yes,available for 1.22 (installs on update),integratedmodmanager,available,1.1.3
+Integrated Mod Manager,https://mods.vintagestory.at/imm,Accessibility,1.22,yes,available for 1.22 (installs on update),integratedmodmanager,available,1.1.4
 Yang's Evil Arse Interaction Range Patch,https://mods.vintagestory.at/show/mod/56866,Fix,1.22,yes,available for 1.22 (installs on update),evilinteractionrangehack,available,6.9.0
 Craftable Locusts,https://mods.vintagestory.at/craftablelocusts,Utility,1.22,yes,available for 1.22 (installs on update),craftablelocusts,available,2.5.0
 Extended Rail Set for Yang's Transport Tycoon,https://mods.vintagestory.at/extendedrailset,Addon,1.22,yes,available for 1.22 (installs on update),yttextendedrails,available,1.2.6
@@ -155,18 +153,17 @@ Basic Diagonals For Yang's Transport Tycoon,https://mods.vintagestory.at/show/mo
 Too Many Tabs! Scrollable Creative Inventory Tabs,https://mods.vintagestory.at/show/mod/63049,Misc.,1.22,yes,available for 1.22 (installs on update),scrollbarcreativeinventorytabs,available,2.0.5
 Enhanced Interaction Picker For YTT,https://mods.vintagestory.at/show/mod/63405,Misc.,1.22,yes,available for 1.22 (installs on update),yttenhancedinteractionfiltering,available,1.1.0
 Drinkable Interaction Ordering Patch,https://mods.vintagestory.at/show/mod/50412,Harmony Patching,1.22,yes,available for 1.22 (installs on update),yangcoifix,available,5.0.0
-AstraTerra,https://mods.vintagestory.at/show/mod/50376,Other,1.22,yes,available for 1.22 (installs on update),astraterra,available,0.15.0
-Place it Anywhere,https://mods.vintagestory.at/show/mod/57484,Cosmetics,1.22,yes,available for 1.22 (installs on update),placeitanywhere,available,0.7.9
-Panning Machine,https://mods.vintagestory.at/panningmachine,Technology,1.22,yes,available for 1.22 (installs on update),panningmachine,available,1.2.6
+Place it Anywhere,https://mods.vintagestory.at/show/mod/57484,Cosmetics,1.22,yes,available for 1.22 (installs on update),placeitanywhere,available,0.7.10
+Panning Machine,https://mods.vintagestory.at/panningmachine,Technology,1.22,yes,available for 1.22 (installs on update),panningmachine,available,1.2.7
 Opine Upon Pine,https://mods.vintagestory.at/show/mod/39996,Graphics,1.22,yes,available for 1.22 (installs on update),opineuponpine,available,1.1.0
-Teapot's Giant Boar,https://mods.vintagestory.at/teapotsgiantboar,Creatures,1.22,yes,available for 1.22 (installs on update),teapotsgiantboar,available,1.1.0
+Teapot's Giant Boar,https://mods.vintagestory.at/teapotsgiantboar,Creatures,1.22,yes,available for 1.22 (installs on update),teapotsgiantboar,available,1.1.1
 YTT Place-on-Slabs Compatibility Mod,https://mods.vintagestory.at/show/mod/69853,Compatibility,1.22,yes,available for 1.22 (installs on update),yttplaceonslabscompatibility,available,1.0.0
-Forgotten Armory: Core,https://mods.vintagestory.at/show/mod/66838,Misc.,1.22,yes,available for 1.22 (installs on update),facore,available,1.4.2
+Forgotten Armory: Core,https://mods.vintagestory.at/show/mod/66838,Misc.,1.22,yes,available for 1.22 (installs on update),facore,available,1.6.0
 Pet AI,https://mods.vintagestory.at/show/mod/1618,Creatures,1.22,yes,available for 1.22 (installs on update),petai,available,5.1.2
 Jaunt: Entity Movement System,https://mods.vintagestory.at/show/mod/25170,Utility,1.22,yes,available for 1.22 (installs on update),jaunt,available,3.3.1
 BPFFC Place-on-Slabs Compatibility Mod,https://mods.vintagestory.at/show/mod/69859,Compatibility,1.22,yes,available for 1.22 (installs on update),bpffcplaceonslabscompatibility,available,1.0.1
-Deciduous Trees,https://mods.vintagestory.at/deciduoustrees,Tweak,1.22,yes,available for 1.22 (installs on update),deciduoustrees,available,2.1.0
-Leaf Litter,https://mods.vintagestory.at/leaflitter,Tweak,1.22,yes,available for 1.22 (installs on update),leaflitter,available,1.4.1
+Deciduous Trees,https://mods.vintagestory.at/deciduoustrees,Tweak,1.22,yes,available for 1.22 (installs on update),deciduoustrees,available,2.1.4
+Leaf Litter,https://mods.vintagestory.at/leaflitter,Tweak,1.22,yes,available for 1.22 (installs on update),leaflitter,available,2.0.0
 smithingplus,,Misc.,1.22,yes,,smithingplus,available,1.8.10
 Windmill Sail Fix,,Misc.,1.22,,,windmillsailfix,available,2.0.2
 Labeled Trunks,,Storage,1.22,yes,,labeledtrunk,available,1.1.13
@@ -174,3 +171,5 @@ Weapon Pack Alpha (quenchable),,Misc.,1.22,yes,"custom 1.9.0 build — quenching
 Flowers & Mushrooms Cultivation,,Tweak,1.22,yes,custom mod — cultivate alchemy flowers and mushrooms in garden beds,floramycology,available,1.0.1
 All Helve Workable,,Tweak,1.22,yes,custom build — makes all anvil recipes fully workable by the helve hammer (client+server),allhelveworkable,available,1.0.3
 Dashboard Stats Exporter,,Server tooling,1.22,yes,"server-only — exports Crew tab stats, also in SERVER_ONLY_MODS",dashboardstats,available,0.1.4
+astraterra,,Other,1.22,yes,,astraterra,available,0.15.0
+chiseledgroundplacement,,Other,1.22,yes,,chiseledgroundplacement,available,0.2.2
