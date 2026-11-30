@@ -1,6 +1,6 @@
 {
   "game_version": "1.22.7",
-  "generated": "20261130-161616",
+  "generated": "20261130-162629",
   "count": 160,
   "mods": [
     {
@@ -1455,22 +1455,22 @@
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/Natural%20Foliage_v0.04.zip"
     },
     {
-      "filename": "OptiTime-1.5.17.zip",
-      "sha256": "6a7bd01b2bd028dc5ee6ab67c54e95f5eae98a002550527c819925bea8d48182",
-      "size": 201377,
+      "filename": "OptiTime-1.5.20.zip",
+      "sha256": "13dcb61146118693071c5af8ff2eaeddb6766b812e014b62ddb679d80203de70",
+      "size": 286708,
       "modid": "optitime",
-      "version": "1.5.17",
+      "version": "1.5.20",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/OptiTime-1.5.17.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/OptiTime-1.5.20.zip"
     },
     {
-      "filename": "StepUpAdvanced_1.4.0.zip",
-      "sha256": "d0cdc892ddd6f0cdfa6a6e3de7de0e16d9a4773723246d532e0d441bf7df3e1b",
-      "size": 102865,
+      "filename": "StepUpAdvanced_1.6.0.zip",
+      "sha256": "85ebfb973e0f3d56efea035d142b7d97b566c5adf87bd8dabc20378dd3b4f029",
+      "size": 114768,
       "modid": "stepupadvanced",
-      "version": "1.4.0",
+      "version": "1.6.0",
       "name": null,
-      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/StepUpAdvanced_1.4.0.zip"
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/StepUpAdvanced_1.6.0.zip"
     },
     {
       "filename": "statushudcont_4.4.0.zip",
