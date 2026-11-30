@@ -1,7 +1,7 @@
 {
   "game_version": "1.22.7",
-  "generated": "20261130-162629",
-  "count": 160,
+  "generated": "20261130-190016",
+  "count": 161,
   "mods": [
     {
       "filename": "ExtraInfo-v2.2.1.zip",
@@ -11,6 +11,15 @@
       "version": "2.2.1",
       "name": null,
       "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/ExtraInfo-v2.2.1.zip"
+    },
+    {
+      "filename": "handbookperffix.zip",
+      "sha256": "81e58cb08ab487b8af7c8f58bd4b6667b5956dc7fd0bd8d22d4bd35f3c4107f1",
+      "size": 8930,
+      "modid": "handbookperffix",
+      "version": "1.0.0",
+      "name": null,
+      "url": "https://raw.githubusercontent.com/ConnyZs/VintageStory/main/mods/handbookperffix.zip"
     },
     {
       "filename": "windmillsailfix.zip",

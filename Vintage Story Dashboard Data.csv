@@ -171,5 +171,6 @@ Weapon Pack Alpha (quenchable),,Misc.,1.22,yes,"custom 1.9.0 build — quenching
 Flowers & Mushrooms Cultivation,,Tweak,1.22,yes,custom mod — cultivate alchemy flowers and mushrooms in garden beds,floramycology,available,1.0.1
 All Helve Workable,,Tweak,1.22,yes,custom build — makes all anvil recipes fully workable by the helve hammer (client+server),allhelveworkable,available,1.0.3
 Dashboard Stats Exporter,,Server tooling,1.22,yes,"server-only — exports Crew tab stats, also in SERVER_ONLY_MODS",dashboardstats,available,0.1.4
+Handbook Perf Fix,,Misc.,1.22,,custom mod — speeds up the Survival Handbook's first-open build on heavily modded servers (~240s -> ~36s measured here),handbookperffix,available,1.0.0
 astraterra,,Other,1.22,yes,,astraterra,available,0.15.0
 chiseledgroundplacement,,Other,1.22,yes,,chiseledgroundplacement,available,0.2.2

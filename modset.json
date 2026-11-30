@@ -1,15 +1,15 @@
 {
   "server_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset.zip",
   "full_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset-full.zip",
-  "server_count": 160,
-  "full_count": 164,
-  "server_size": 251327793,
-  "full_size": 252346649,
+  "server_count": 161,
+  "full_count": 165,
+  "server_size": 251336837,
+  "full_size": 252355693,
   "client_only": [
     "Natural Foliage",
     "OptiTime",
     "Status HUD",
     "StepUp Advanced"
   ],
-  "generated": "20261130-162756"
+  "generated": "20261130-190143"
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "20261130-162836",
+  "generated": "20261130-190228",
   "game_version": "1.22.7",
   "check_ts": "20261129-200119",
   "latest_engine": "1.22.7",
@@ -8,17 +8,17 @@
   "modset": {
     "server_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset.zip",
     "full_url": "https://github.com/ConnyZs/VintageStory/releases/download/modset/modset-full.zip",
-    "server_count": 160,
-    "full_count": 164,
-    "server_size": 251327793,
-    "full_size": 252346649,
+    "server_count": 161,
+    "full_count": 165,
+    "server_size": 251336837,
+    "full_size": 252355693,
     "client_only": [
       "Natural Foliage",
       "OptiTime",
       "Status HUD",
       "StepUp Advanced"
     ],
-    "generated": "20261130-162756"
+    "generated": "20261130-190143"
   },
   "admin_url": "http://127.0.0.1:3042",
   "categories": [
@@ -53,7 +53,7 @@
     "Weapons",
     "Worldgen"
   ],
-  "count": 174,
+  "count": 175,
   "mods": [
     {
       "name": "Adventurer's Walking Stick",
@@ -2992,6 +2992,25 @@
       "proposed": false,
       "custom": true,
       "client_only": false
+    },
+    {
+      "name": "Handbook Perf Fix",
+      "modid": "handbookperffix",
+      "section": "1.22",
+      "category": "Misc.",
+      "on_server": false,
+      "link": null,
+      "repo_link": "https://github.com/ConnyZs/vs-handbookperffix",
+      "server_state": "",
+      "avail": "available",
+      "note": "custom mod \u2014 speeds up the Survival Handbook's first-open build on heavily modded servers (~240s -> ~36s measured here)",
+      "version": "1.0.0",
+      "build_version": "1.0.0",
+      "build_branch": null,
+      "update_pending": false,
+      "proposed": false,
+      "custom": true,
+      "client_only": true
     },
     {
       "name": "astraterra",
