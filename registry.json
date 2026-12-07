@@ -1,7 +1,7 @@
 {
-  "generated": "20261206-200121",
+  "generated": "20261207-200120",
   "game_version": "1.22.7",
-  "check_ts": "20261206-200121",
+  "check_ts": "20261207-200120",
   "latest_engine": "1.22.7",
   "restart_needed": "20261130-161843",
   "last_deploy_ts": "20261130-161843",
@@ -2090,9 +2090,9 @@
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
       "version": "2.2.1",
-      "build_version": "2.2.1",
+      "build_version": "2.3.0",
       "build_branch": "1.22",
-      "update_pending": false,
+      "update_pending": true,
       "proposed": false
     },
     {
@@ -2770,9 +2770,9 @@
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
       "version": "1.6.0",
-      "build_version": "1.6.0",
+      "build_version": "1.7.0",
       "build_branch": "1.22",
-      "update_pending": false,
+      "update_pending": true,
       "proposed": false
     },
     {
