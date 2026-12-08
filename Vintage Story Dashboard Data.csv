@@ -1,12 +1,12 @@
 Name,Link,Category,Section,On server,Note,ModID,Availability,Server version
-Adventurer's Walking Stick,https://mods.vintagestory.at/show/mod/34545,Utility,1.22,yes,available for 1.22 (installs on update),walkingstick,available,3.0.12
-Papiers Peints,https://mods.vintagestory.at/show/mod/40762,Cosmetics,1.21,yes,no 1.22 build yet — 1.21 build likely works (installs),papierspeints,likely,1.0.1
-Salty´s Bird´s Eye,https://mods.vintagestory.at/birdseye,QoL,1.22,no,available for 1.22 (installs on update),birdseye,available,0.1.4
-AE Titanium Tools Reborn,https://mods.vintagestory.at/aetstoolsreborn,Crafting,1.22,yes,available for 1.22 (installs on update),tstools,available,3.1.2
-Natural Foliage,https://mods.vintagestory.at/naturalfoliage,Cosmetics,optional,no,available for 1.22 (installs on update),naturalfoliage,available,0.0.4
-Alchemy,https://mods.vintagestory.at/alchemy,Magic,1.22,yes,available for 1.22 (installs on update),alchemy,available,2.1.25
-Coriaender Shaders,https://mods.vintagestory.at/coriaendershaders,Graphics,optional,no,available for 1.22 (installs on update),coriaendershaders,available,
-All Classes,https://mods.vintagestory.at/allclasses,Cosmetics,1.22,yes,available for 1.22 (installs on update),allclasses,available,2.3.3
+Adventurer's Walking Stick,https://mods.vintagestory.at/show/mod/34545,Utility,1.22,yes,not on ModDB / link unresolved,,not-found,
+Papiers Peints,https://mods.vintagestory.at/show/mod/40762,Cosmetics,1.21,yes,not on ModDB / link unresolved,,not-found,
+Salty´s Bird´s Eye,https://mods.vintagestory.at/birdseye,QoL,1.22,no,not on ModDB / link unresolved,birdseye,not-found,0.1.4
+AE Titanium Tools Reborn,https://mods.vintagestory.at/aetstoolsreborn,Crafting,1.22,yes,not on ModDB / link unresolved,aetstoolsreborn,not-found,
+Natural Foliage,https://mods.vintagestory.at/naturalfoliage,Cosmetics,optional,no,not on ModDB / link unresolved,naturalfoliage,not-found,0.0.4
+Alchemy,https://mods.vintagestory.at/alchemy,Magic,1.22,yes,not on ModDB / link unresolved,alchemy,not-found,2.1.25
+Coriaender Shaders,https://mods.vintagestory.at/coriaendershaders,Graphics,optional,no,not on ModDB / link unresolved,coriaendershaders,not-found,
+All Classes,https://mods.vintagestory.at/allclasses,Cosmetics,1.22,yes,not on ModDB / link unresolved,allclasses,not-found,2.3.3
 Status Hud Continued,https://mods.vintagestory.at/statushudcont,Utility,optional,no,available for 1.22 (installs on update),statushudcont,available,4.4.0
 Animal cages,https://mods.vintagestory.at/animalcages,Utility,1.22,yes,available for 1.22 (installs on update),animalcages,available,5.0.1
 Real Grapes,https://mods.vintagestory.at/realgrapes,Worldgen,1.21,no,available for 1.22 (installs on update),apegrapes,available,1.4.0
@@ -172,3 +172,5 @@ Flowers & Mushrooms Cultivation,,Tweak,1.22,yes,custom mod — cultivate alchemy
 All Helve Workable,,Tweak,1.22,yes,custom build — makes all anvil recipes fully workable by the helve hammer (client+server),allhelveworkable,available,1.0.3
 Dashboard Stats Exporter,,Server tooling,1.22,yes,"server-only — exports Crew tab stats, also in SERVER_ONLY_MODS",dashboardstats,available,0.1.4
 Handbook Perf Fix,,Misc.,1.22,,custom mod — speeds up the Survival Handbook's first-open build on heavily modded servers (~240s -> ~36s measured here),handbookperffix,available,1.0.0
+tstools,,Other,1.22,yes,,tstools,available,3.1.2
+walkingstick,,Other,1.22,yes,,walkingstick,available,3.0.12
