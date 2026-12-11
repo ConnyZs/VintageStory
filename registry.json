@@ -1,7 +1,7 @@
 {
-  "generated": "20261210-200120",
+  "generated": "20261211-200121",
   "game_version": "1.22.7",
-  "check_ts": "20261210-200120",
+  "check_ts": "20261211-200121",
   "latest_engine": "1.22.7",
   "restart_needed": "20261130-161843",
   "last_deploy_ts": "20261130-161843",
@@ -2736,9 +2736,9 @@
       "avail": "available",
       "note": "available for 1.22 (installs on update)",
       "version": "1.1.1",
-      "build_version": "1.1.1",
+      "build_version": "1.1.2",
       "build_branch": "1.22",
-      "update_pending": false,
+      "update_pending": true,
       "proposed": false
     },
     {
